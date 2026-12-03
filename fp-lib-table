@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "coolant-sense")(type "KiCad")(uri "${KIPRJMOD}/lib/coolant-sense.pretty")(options "")(descr "Stock KiCad 9 footprints used by this board"))
+)

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="Inter, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <title>Coolant Sense v1: sensor cable</title>
+  <rect width="1200" height="900" fill="#f7f5fb"/>
+  <text x="30" y="42" font-size="24" font-weight="700" fill="#7a1fff">Coolant Sense v1 · sensor cable</text>
+  <text x="30" y="66" fill="#5b4b78" font-size="14">PowerBoard 12-pin header (4 single male pins) → 2×2 Dupont housing on the board's J3</text>
+
+  <!-- ============ PowerBoard header ============ -->
+  <rect x="30" y="95" width="330" height="520" rx="12" fill="#ffffff" stroke="#b9a6d6" stroke-width="2"/>
+  <text x="48" y="122" font-weight="700" fill="#3a2a57">PowerBoard 12-pin header</text>
+  <text x="48" y="140" font-size="12" fill="#7d6b9c">female sockets, labelled, pins numbered top → bottom</text>
+  <rect x="232" y="152" width="44" height="450" rx="5" fill="#2b2b2b"/>
+  <g font-size="14" text-anchor="end" fill="#7d6b9c">
+    <text x="222" y="180">1  GND</text>
+    <text x="222" y="216" fill="#b8860b" font-weight="700">2  +12 V  (keep clear)</text>
+    <text x="222" y="252">3  5 V</text>
+    <text x="222" y="288">4  3.3 V</text>
+    <text x="222" y="324">5  ARGB</text>
+    <text x="222" y="360">6  T1</text>
+    <text x="222" y="396">7  T2</text>
+    <text x="222" y="432">8  F1R</text>
+    <text x="222" y="468">9  F2R</text>
+    <text x="222" y="504">10  P1R (pump)</text>
+    <text x="222" y="540">11  P2R</text>
+    <text x="222" y="576">12  GND</text>
+  </g>
+  <!-- socket holes -->
+  <g fill="#555">
+    <rect x="246" y="168" width="16" height="16" rx="2"/><rect x="246" y="204" width="16" height="16" rx="2" fill="#b8860b"/>
+    <rect x="246" y="240" width="16" height="16" rx="2"/><rect x="246" y="276" width="16" height="16" rx="2"/>
+    <rect x="246" y="312" width="16" height="16" rx="2"/><rect x="246" y="348" width="16" height="16" rx="2"/>
+    <rect x="246" y="384" width="16" height="16" rx="2"/><rect x="246" y="420" width="16" height="16" rx="2"/>
+    <rect x="246" y="456" width="16" height="16" rx="2"/><rect x="246" y="492" width="16" height="16" rx="2"/>
+    <rect x="246" y="528" width="16" height="16" rx="2"/><rect x="246" y="564" width="16" height="16" rx="2"/>
+  </g>
+  <!-- the four used pins: male Dupont pins + heat-shrink -->
+  <g>
+    <rect x="252" y="172" width="70" height="8" fill="#c9a227"/><rect x="300" y="166" width="40" height="20" rx="4" fill="#222"/>
+    <rect x="252" y="244" width="70" height="8" fill="#c9a227"/><rect x="300" y="238" width="40" height="20" rx="4" fill="#d62828"/>
+    <rect x="252" y="352" width="70" height="8" fill="#c9a227"/><rect x="300" y="346" width="40" height="20" rx="4" fill="#e0b400"/>
+    <rect x="252" y="496" width="70" height="8" fill="#c9a227"/><rect x="300" y="490" width="40" height="20" rx="4" fill="#1f6feb"/>
+  </g>
+
+  <!-- ============ wires ============ -->
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <path d="M340 176 C 520 176, 600 300, 790 300" stroke="#222"/>
+    <path d="M340 248 C 540 248, 620 380, 870 380" stroke="#d62828"/>
+    <path d="M340 356 C 560 356, 640 260, 870 300" stroke="#e0b400"/>
+    <path d="M340 500 C 560 500, 640 400, 790 380" stroke="#1f6feb"/>
+  </g>
+  <g font-size="14" font-weight="700">
+    <text x="348" y="160" fill="#222">GND</text>
+    <text x="348" y="232" fill="#d62828">5 V</text>
+    <text x="348" y="340" fill="#b38f00">T1</text>
+    <text x="348" y="484" fill="#1f6feb">RPM</text>
+  </g>
+
+  <!-- ============ J3 housing, wire side ============ -->
+  <text x="690" y="122" font-weight="700" fill="#3a2a57">2×2 Dupont housing, seen from the WIRE side</text>
+  <text x="690" y="140" font-size="12" fill="#7d6b9c">as it sits on the board: stand beyond the board's top edge and look back at J3's pin tips</text>
+  <rect x="770" y="250" width="200" height="180" rx="10" fill="#2b2b2b"/>
+  <g>
+    <rect x="790" y="270" width="70" height="60" rx="6" fill="#444"/>
+    <rect x="880" y="270" width="70" height="60" rx="6" fill="#444"/>
+    <rect x="790" y="350" width="70" height="60" rx="6" fill="#444"/>
+    <rect x="880" y="350" width="70" height="60" rx="6" fill="#444"/>
+  </g>
+  <g>
+    <circle cx="825" cy="300" r="13" fill="#222" stroke="#fff" stroke-width="2"/>
+    <circle cx="915" cy="300" r="13" fill="#e0b400" stroke="#fff" stroke-width="2"/>
+    <circle cx="825" cy="380" r="13" fill="#1f6feb" stroke="#fff" stroke-width="2"/>
+    <circle cx="915" cy="380" r="13" fill="#d62828" stroke="#fff" stroke-width="2"/>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#fff">
+    <text x="825" y="327">GND</text><text x="915" y="327">T1</text>
+    <text x="825" y="407">RPM</text><text x="915" y="407">5 V</text>
+  </g>
+  <!-- orientation cues -->
+  <text x="1000" y="306" fill="#3a2a57" font-size="13">upper pins</text>
+  <text x="1000" y="386" fill="#3a2a57" font-size="13">lower pins</text>
+  <rect x="750" y="446" width="240" height="12" rx="3" fill="#cfc6dd"/>
+  <text x="870" y="478" font-size="13" text-anchor="middle" fill="#5b4b78">board (components facing up) under the plug</text>
+  <text x="772" y="236" font-size="13" fill="#5b4b78">← END side</text>
+  <text x="968" y="236" font-size="13" fill="#5b4b78" text-anchor="end">CHIP side →</text>
+
+  <!-- ============ top-view inset ============ -->
+  <rect x="660" y="505" width="510" height="150" rx="12" fill="#ffffff" stroke="#b9a6d6" stroke-width="2"/>
+  <text x="678" y="530" font-size="13" font-weight="700" fill="#3a2a57">Board from above (for orientation)</text>
+  <rect x="700" y="575" width="420" height="58" rx="3" fill="#eceaf2" stroke="#9a8fb3"/>
+  <text x="820" y="569" font-size="11" fill="#5b4b78">top edge</text>
+  <rect x="664" y="572" width="62" height="64" rx="3" fill="#2b2b2b"/>
+  <text x="695" y="652" font-size="11" text-anchor="middle" fill="#5b4b78">9-pin socket</text>
+  <rect x="880" y="585" width="60" height="38" rx="3" fill="#333"/>
+  <text x="910" y="652" font-size="11" text-anchor="middle" fill="#5b4b78">chip</text>
+  <rect x="1032" y="596" width="56" height="20" rx="2" fill="#2b2b2b"/>
+  <g stroke="#c9a227" stroke-width="5">
+    <line x1="1046" y1="596" x2="1046" y2="560"/>
+    <line x1="1074" y1="596" x2="1074" y2="560"/>
+  </g>
+  <text x="1018" y="590" font-size="11" text-anchor="end" fill="#5b4b78">T1/5V col.</text>
+  <text x="1095" y="628" font-size="11" fill="#5b4b78">GND/RPM col.</text>
+  <text x="1060" y="652" font-size="11" text-anchor="middle" fill="#5b4b78">J3 (pins point to the top edge)</text>
+  <text x="1120" y="555" font-size="18" fill="#7a1fff">👁</text>
+  <path d="M1128 560 L1080 572" stroke="#7a1fff" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#7a1fff"/></marker></defs>
+
+  <!-- ============ table ============ -->
+  <g font-size="14">
+    <rect x="30" y="680" width="1140" height="205" rx="10" fill="#ffffff" stroke="#b9a6d6" stroke-width="2"/>
+    <text x="50" y="710" font-weight="700" fill="#3a2a57">Wire</text>
+    <text x="200" y="710" font-weight="700" fill="#3a2a57">PowerBoard pin</text>
+    <text x="400" y="710" font-weight="700" fill="#3a2a57">J3 cavity (wire side view above)</text>
+    <text x="760" y="710" font-weight="700" fill="#3a2a57">Board net / what it reads</text>
+    <line x1="45" y1="720" x2="1155" y2="720" stroke="#e3dcef"/>
+    <rect x="50" y="731" width="36" height="12" rx="3" fill="#e0b400"/><text x="96" y="742">T1</text>
+    <text x="200" y="742">6</text><text x="400" y="742">upper, CHIP side</text><text x="760" y="742">T1_IN · coolant temperature</text>
+    <rect x="50" y="763" width="36" height="12" rx="3" fill="#222"/><text x="96" y="774">GND</text>
+    <text x="200" y="774">1</text><text x="400" y="774">upper, END side</text><text x="760" y="774">SENSE_GND · reference (via 4.7k)</text>
+    <rect x="50" y="795" width="36" height="12" rx="3" fill="#d62828"/><text x="96" y="806">5 V</text>
+    <text x="200" y="806">3</text><text x="400" y="806">lower, CHIP side</text><text x="760" y="806">V5_IN · PowerBoard 5 V (auto-calibration)</text>
+    <rect x="50" y="827" width="36" height="12" rx="3" fill="#1f6feb"/><text x="96" y="838">RPM</text>
+    <text x="200" y="838">10 (P1R)</text><text x="400" y="838">lower, END side</text><text x="760" y="838">TACH_IN · pump speed</text>
+    <text x="50" y="862" font-size="12" fill="#7d6b9c">Wire colours are only a suggestion. Pin 2 (+12 V) sits between GND (1) and 5 V (3): double-check those two before powering on.</text>
+    <text x="50" y="878" font-size="12" fill="#7d6b9c">Every board input is behind 4.7k or more, but 12 V on an input is outside the chip ratings: never rely on it.</text>
+  </g>
+</svg>

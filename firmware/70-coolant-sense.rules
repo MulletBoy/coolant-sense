@@ -1,0 +1,6 @@
+# Coolant Sense v1: let the logged-in user flash and talk to the board without root.
+# Install: sudo cp 70-coolant-sense.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+# STM32 ROM bootloader (DFU), used for flashing
+SUBSYSTEM=="usb", ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", TAG+="uaccess"
+# The running board, matched by its product string (the default USB ID 1209:0001 is a shared test ID)
+KERNEL=="hidraw*", ATTRS{product}=="Coolant Sense v1", TAG+="uaccess"

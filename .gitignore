@@ -1,0 +1,10 @@
+*.kicad_prl
+*-backups/
+fp-info-cache
+lib/tools/
+build/
+build-drc.json
+build-padpos.txt
+firmware/ext/
+firmware/build/
+__pycache__/
